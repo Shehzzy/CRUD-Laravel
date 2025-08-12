@@ -60,4 +60,10 @@ class ProductController extends Controller
         $product->update($data);
         return redirect(route("Products.index"))->with('success', "Product updated successfullly");
     }
+
+    public function destroy(Product $product) {
+        $product->delete();
+        return redirect(route("Products.index"))->with('success', "Product deleted successfullly");
+
+    }
 }

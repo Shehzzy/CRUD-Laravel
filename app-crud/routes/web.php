@@ -15,6 +15,8 @@ Route::get("/products/create", [ProductController::class, 'create'])->name("Prod
 Route::post("/products", [ProductController::class, 'store'])->name("Products.store");
 Route::get("/products/{product}/edit", [ProductController::class, 'edit'])->name("Products.edit");
 Route::put("/products/{product}/update", [ProductController::class, 'update'])->name("Products.update");
+Route::put("/products/{product}/destroy", [ProductController::class, 'destroy'])->name("Products.destroy");
+
 
 
 
